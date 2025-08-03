@@ -1,0 +1,22 @@
+{
+    "Courses": [
+        {
+            "id": 1,
+            "title": "HTML",
+            "img": "https://www.learnfly.com/img/post_img/921912164_1_kbu_ongevucvfmpynj191g.png",
+            "desc": "Beginner level HTML Course"
+        },
+        {
+            "id": 2,
+            "title": "CSS",
+            "img": "https://img-c.udemycdn.com/course/480x270/3745588_4131_3.jpg",
+            "desc": "Beginner level CSS\nCourse"
+        },
+        {
+            "id": 3,
+            "title": "JavaScript",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu_InFoDmGSVWVaJE6XDklfceH4MmuXHFU_w&s",
+            "desc": "Beginner level JavaScript Course"
+        }
+    ]
+}
